@@ -1,0 +1,11 @@
+{
+  "author": "Megvii (YOLOX)",
+  "homepage": "https://github.com/Megvii-BaseDetection/YOLOX",
+  "description": {
+    "en": "A test that the checks refuse a wrong sha256.",
+    "vi": "Thử việc từ chối file sai sha256."
+  },
+  "url": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx",
+  "minApp": "0.8.0",
+  "trainingData": "COCO 2017, by the YOLOX authors"
+}
