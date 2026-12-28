@@ -1,0 +1,11 @@
+{
+  "author": "Megvii (YOLOX)",
+  "homepage": "https://github.com/Megvii-BaseDetection/YOLOX",
+  "description": {
+    "en": "Finds phones in the picture, for example in a hand or on a desk. Works best on a zone close to the camera with the sharp picture on.",
+    "vi": "Tìm điện thoại trong khung hình, ví dụ trên tay hoặc trên bàn. Hợp nhất với vùng gần camera và bật hình nét."
+  },
+  "url": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx",
+  "minApp": "0.8.0",
+  "trainingData": "COCO 2017, by the YOLOX authors"
+}

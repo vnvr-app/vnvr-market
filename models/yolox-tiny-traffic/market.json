@@ -1,0 +1,11 @@
+{
+  "author": "Megvii (YOLOX)",
+  "homepage": "https://github.com/Megvii-BaseDetection/YOLOX",
+  "description": {
+    "en": "Finds people and vehicles with less work than YOLOX-s: for cameras that look at something close and well lit.",
+    "vi": "Tìm người và xe, nhẹ hơn YOLOX-s: cho camera nhìn gần và đủ sáng."
+  },
+  "url": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_tiny.onnx",
+  "minApp": "0.8.0",
+  "trainingData": "COCO 2017, by the YOLOX authors"
+}

@@ -1,0 +1,11 @@
+{
+  "author": "Megvii (YOLOX)",
+  "homepage": "https://github.com/Megvii-BaseDetection/YOLOX",
+  "description": {
+    "en": "Finds dogs and cats, in a yard or indoors, by day and in infrared pictures with enough light.",
+    "vi": "Tìm chó và mèo, ngoài sân hoặc trong nhà, ban ngày và hình hồng ngoại đủ sáng."
+  },
+  "url": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx",
+  "minApp": "0.8.0",
+  "trainingData": "COCO 2017, by the YOLOX authors"
+}

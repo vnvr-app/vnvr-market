@@ -1,0 +1,26 @@
+name: Check
+# Runs for every pull request, also from forks: no secrets, read-only token.
+on:
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: pr, persist-credentials: false }
+      # The market as it is now: its checks, not the ones a change brings.
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.event.pull_request.base.sha }}", path: base, persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r base/tools/requirements.txt
+      - name: Check the models
+        run: python base/tools/market.py check --root pr --base base --summary "$GITHUB_STEP_SUMMARY"
+      - name: Test the tools
+        run: python -m unittest discover -s pr/tools -p 'test_*.py'
