@@ -1,0 +1,11 @@
+{
+  "author": "Megvii (YOLOX)",
+  "homepage": "https://github.com/Megvii-BaseDetection/YOLOX",
+  "description": {
+    "en": "Finds backpacks, handbags and suitcases, for example on a zone that must stay empty.",
+    "vi": "Tìm ba lô, túi xách và vali, ví dụ ở vùng phải để trống."
+  },
+  "url": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx",
+  "minApp": "0.8.0",
+  "trainingData": "COCO 2017, by the YOLOX authors"
+}
