@@ -1,8 +1,8 @@
 [English](README.md) · **Tiếng Việt**
 
-# Chợ model VNVR
+# Thư viện model VNVR
 
-Các model AI mọi người chia sẻ cho [VNVR](https://github.com/vnvr-app/vnvr-desktop). Model ở đây hiện trong app tại **Giám sát › Model AI › Thêm model › Chợ model**.
+Các model AI mọi người chia sẻ cho [VNVR](https://github.com/vnvr-app/vnvr-desktop). Model ở đây hiện trong app tại **AI › Thư viện model**.
 
 Mỗi model đều đã được repo này mở, chạy thử và có người duyệt đọc qua. Như vậy là model chạy được trong VNVR và giấy phép cho dùng trong công việc. Việc này không nói lên model nhận diện đúng đến đâu, nên hãy thử trên một camera trước.
 
@@ -17,7 +17,7 @@ Bạn cần một model ONNX thuộc loại YOLOX, YOLOv5, YOLOv8 hoặc YOLO11,
 
 | File | Nội dung |
 |---|---|
-| `vnvr-model.json` | Cách VNVR chạy model ([mọi trường](https://github.com/vnvr-app/vnvr-desktop/blob/main/docs/reference/ai-detectors.vi.md)). Ở chợ, `source`, `sha256`, `license` và `classes` là bắt buộc |
+| `vnvr-model.json` | Cách VNVR chạy model ([mọi trường](https://github.com/vnvr-app/vnvr-desktop/blob/main/docs/reference/ai-detectors.vi.md)). Ở thư viện, `source`, `sha256`, `license` và `classes` là bắt buộc |
 | `market.json` | `author`, `homepage`, `description` (`en`, thêm `vi` nếu được), `url` của file `.onnx`, `minApp` (`0.8.0`), `trainingData` |
 | `README.md` | Model dùng để làm gì, train thế nào, yếu ở đâu |
 
@@ -43,6 +43,6 @@ Khi mở pull request, bạn xác nhận mình được phép chia sẻ model th
 
 ## Cách hoạt động
 
-Khi merge, file model được chép vào release `models` của repo và `index.json` được ghi ở nhánh `index` cho VNVR đọc. App chỉ tải từ release đó và so sha256, nên file không thể bị đổi sau khi duyệt. Xoá thư mục là gỡ model khỏi chợ; máy đã cài vẫn giữ.
+Khi merge, file model được chép vào release `models` của repo và `index.json` được ghi ở nhánh `index` cho VNVR đọc. App chỉ tải từ release đó và so sha256, nên file không thể bị đổi sau khi duyệt. Xoá thư mục là gỡ model khỏi thư viện; máy đã cài vẫn giữ.
 
 Phần kiểm tra và công cụ dùng Apache-2.0. Mỗi model có giấy phép riêng.

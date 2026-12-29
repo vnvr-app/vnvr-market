@@ -1,8 +1,8 @@
 **English** · [Tiếng Việt](README.vi.md)
 
-# VNVR model market
+# VNVR model library
 
-AI models people share for [VNVR](https://github.com/vnvr-app/vnvr-desktop). They show up in the app under **Monitoring › Models & plugins › Add a model › Market**.
+AI models people share for [VNVR](https://github.com/vnvr-app/vnvr-desktop). They show up in the app under **AI › Model library**.
 
 Every model here was opened and run by the checks of this repository, and read by a maintainer. That says it works in VNVR and its licence allows use at work. It does not say how well it finds things: try it on one camera first.
 
@@ -43,6 +43,6 @@ By opening a pull request you confirm that you may share the model under its lic
 
 ## How it works
 
-A merge copies the model file to this repository's release `models` and writes `index.json` on the branch `index`, which VNVR reads. The app downloads only from that release and compares the sha256, so a file cannot change after it was reviewed. Removing a folder removes the model from the market; computers that have it keep it.
+A merge copies the model file to this repository's release `models` and writes `index.json` on the branch `index`, which VNVR reads. The app downloads only from that release and compares the sha256, so a file cannot change after it was reviewed. Removing a folder removes the model from the library; computers that have it keep it.
 
 The checks and tools are Apache-2.0. Each model has its own licence.
