@@ -2,6 +2,8 @@
 
 # Thư viện model VNVR
 
+[![Facebook](https://img.shields.io/badge/Facebook-VNVR%20Vietnam-0866FF?logo=facebook&logoColor=white)](https://www.facebook.com/groups/vnvrapp) [![Discord](https://img.shields.io/badge/Discord-Tham%20gia-5865F2?logo=discord&logoColor=white)](https://discord.gg/Akb7XrJgYg)
+
 Các model AI mọi người chia sẻ cho [VNVR](https://github.com/vnvr-app/vnvr-desktop). Model ở đây hiện trong app tại **AI › Thư viện model**.
 
 Mỗi model đều đã được repo này mở, chạy thử và có người duyệt đọc qua. Như vậy là model chạy được trong VNVR và giấy phép cho dùng trong công việc. Việc này không nói lên model nhận diện đúng đến đâu, nên hãy thử trên một camera trước.
