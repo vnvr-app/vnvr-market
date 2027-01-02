@@ -2,6 +2,8 @@
 
 # VNVR model library
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/Akb7XrJgYg)
+
 AI models people share for [VNVR](https://github.com/vnvr-app/vnvr-desktop). They show up in the app under **AI › Model library**.
 
 Every model here was opened and run by the checks of this repository, and read by a maintainer. That says it works in VNVR and its licence allows use at work. It does not say how well it finds things: try it on one camera first.
